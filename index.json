@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-serial-code",
+  "kind": "serial_code",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T07:42:36.691525+00:00",
+  "bundleCount": 1,
+  "fileCount": 2,
+  "totalBytes": 4375517,
+  "files": [
+    {
+      "path": "stamp_rally/001/bg_stamp_rally.png",
+      "bundleName": "serial_code/stamp_rally/001",
+      "sha256": "ce078cf690944bc399a99bc490b16750b7c5f7129f1c74af93d9871a759342d0",
+      "size": 4062970,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "stamp_rally/001/card_stamp_rally.png",
+      "bundleName": "serial_code/stamp_rally/001",
+      "sha256": "84d4f1779e2ebfb4dc71a52a0364be2c436b8f13ca3c7b3c7ca9bf9f5080d9be",
+      "size": 312547,
+      "width": 1680,
+      "height": 810
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/serial_code/stamp_rally/001",
+      "bundleName": "serial_code/stamp_rally/001",
+      "sha256": "1c7706ee1f94b5bc7d9b9ba88db96aab414cd94d63e20dcadd1920476ed97bdb",
+      "size": 1152640
+    }
+  ],
+  "bundleBytes": 1152640
+}
