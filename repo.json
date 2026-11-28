@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-serial-code",
+  "kind": "serial_code",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-serial-code/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-serial-code/",
+  "status": "ready"
+}
